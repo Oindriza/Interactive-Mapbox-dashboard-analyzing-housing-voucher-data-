@@ -1,0 +1,64 @@
+/* Remove default browser spacing */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #0f0f0f;   /* matches dark map */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Fullscreen map */
+#map {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Legend container */
+.legend {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 12px;
+  border-radius: 6px;
+  color: white;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+/* Tooltip */
+.mapboxgl-popup {
+  max-width: 250px;
+  font-size: 13px;
+}
+
+
+
+.legend {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.85);
+  padding: 12px 14px;
+  border-radius: 8px;
+  color: white;
+  font-size: 13px;
+  line-height: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.legend div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.legend span {
+  width: 16px;
+  height: 16px;
+  margin-right: 8px;
+  border-radius: 3px;
+  display: inline-block;
+}
